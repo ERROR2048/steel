@@ -1,0 +1,3 @@
+name = ANGLER
+based_on = BOULDER
+id = 606

@@ -1,0 +1,12 @@
+The robot models, textures and text in this download are dedicated to the
+public domain under the Creative Commons CC0 1.0 Universal Public Domain
+Dedication: to the extent possible under law, the authors have waived all
+copyright and related or neighbouring rights to them. You may copy, modify,
+distribute and use them, even commercially, without asking permission and
+without giving credit.
+
+Full legal text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+This covers only the files in this download. Real Steel and its content belong
+to their owners; the game data the robots are built on comes from your own
+copy of the game and is not part of this download.

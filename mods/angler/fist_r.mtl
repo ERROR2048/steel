@@ -1,0 +1,3 @@
+newmtl fist_r
+Kd 1 1 1
+map_Kd fist_r_diffuse.png

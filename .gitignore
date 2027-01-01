@@ -1,0 +1,11 @@
+# Рантайм-мусор игры: логи, кэш пайплайнов, скриншоты, бэкапы сейвов.
+# Не коммитить заново (уже трекающиеся файлы игнорирование не скроет -
+# при желании: git rm --cached rs_native_print.log rs_pipeline_cache.bin logs/*.log)
+rs_native_print.log
+rs_pipeline_cache.bin
+logs/
+screenshots/
+backups/
+rs_native/
+texture_export/
+__pycache__/
